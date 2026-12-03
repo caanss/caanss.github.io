@@ -37,4 +37,9 @@ Kontrol tarihi: 28 Ekim 2026.
 
 Bu paket, proje repolarını veya verilerini çalıştırmaz. Portfolyo arayüzü bağımsız ve çevrimdışı açılabilir; dış bağlantılar internet gerektirir.
 
+## Güncelleme — 3 Aralık 2026
+- CV dosyaları yenilendi: `assets/Cansu-Ayaz-CV-EN.pdf` (İngilizce) ve `assets/Cansu-Ayaz-CV.pdf` (Türkçe) aynı içeriğin iki dilli, tek sayfalık güncel sürümleridir.
+- Proje kartlarına "Bireysel proje" / "Ekip projesi" etiketi eklendi. InsightFlow AI bireysel; Steam ve LinkedIn ekip çalışmasıdır (kullanıcı tarafından doğrulandı).
+- InsightFlow AI: yerel `InsightFlow AI – Financial Performance Analysis.pbix` dosyası incelendi. Rapor 3 analiz sayfası içeriyor (Executive Overview, Profitability Analysis, Financial Intelligence) ve DAX ölçüleri kullanıyor (Total Revenue, Total COGS, Gross Profit, Gross Profit Margin %, Revenue Growth %, COGS Growth %, Gross Margin Change (pp)). Dosya henüz repoda olmadığından sitede ekran görüntüsü sunulmadı; yalnızca etiket ve kapsam notu güncellendi.
+
 Son sürümde Steam ve LinkedIn'in orijinal GIF kayıtları, daha küçük animasyonlu WebP kopyaları olarak da sunulur. Ekran içerikleri değiştirilmez; oynatma, kapak slaydı yerine gerçek dashboard karesinden başlar. Durdurma düğmesi sabit görüntüye döner. Hareket azaltma tercihi korunur.
